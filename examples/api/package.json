@@ -20,7 +20,7 @@
     "drizzle-orm": "0.45.2",
     "effect": "3.21.2",
     "effect-v4": "npm:effect@4.0.0-beta.83",
-    "hono": "^4.12.29",
+    "hono": "^4.13.26",
     "pg": "8.20.0",
     "postgres": "3.4.9"
   },
