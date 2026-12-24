@@ -57,7 +57,7 @@
     "postgres": "3.4.9",
     "tsdown": "0.21.10",
     "typescript": "^6.0.3",
-    "vite-plus": "0.1.20",
+    "vite-plus": "1.11.1",
     "vitest": "0.1.20",
     "zod": "4.4.3"
   },

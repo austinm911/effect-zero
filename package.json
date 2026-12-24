@@ -76,7 +76,7 @@
     "@cloudflare/workers-types": "4.20260503.1",
     "@effect-zero/tsconfig": "workspace:*",
     "tsx": "^4.23.0",
-    "vite-plus": "0.1.20"
+    "vite-plus": "1.11.1"
   },
   "overrides": {
     "vite": "catalog:",
